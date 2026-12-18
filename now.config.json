@@ -1,0 +1,6 @@
+{
+  "scope": "x_jtis2_campus_byt",
+  "scopeId": "5b5d4a41c3019f105c12393c05013164",
+  "name": "Campus Bytes",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
